@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Valentine 💕</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ffe6f0, #ffd9ec);
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 3rem;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(255, 120, 170, 0.25);
+      width: 90%;
+      max-width: 420px;
+    }
+
+    h1 {
+      color: #ff5c8a;
+      margin-bottom: 2rem;
+      font-size: 1.7rem;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    button {
+      padding: 0.8rem 1.8rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: #ff5c8a;
+      color: white;
+    }
+
+    #no {
+      background: #f2f2f2;
+      color: #444;
+    }
+
+    #message {
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+      color: #ff5c8a;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Will you be my valentine, babygirl? 💕</h1>
+
+    <div class="buttons">
+      <button id="yes">Yes 💖</button>
+      <button id="no">No</button>
+    </div>
+
+    <div id="message"></div>
+  </div>
+
+  <script>
+    const message = document.getElementById("message");
+
+    document.getElementById("yes").onclick = () => {
+      message.textContent = "alright bubs, see you on 14";
+    };
+
+    document.getElementById("no").onclick = () => {
+      message.textContent = "okay save yourself on 14";
+    };
+  </script>
+</body>
+</html>
